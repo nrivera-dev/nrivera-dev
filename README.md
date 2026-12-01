@@ -12,6 +12,15 @@ Software, Data & Automation Developer from Colombia 🇨🇴 focused on **Backen
 
 ## 🚀 Featured Projects
 
+### 🔎 [job-radar](https://github.com/nrivera-dev/job-radar)
+Concurrent Python ETL pipeline collecting and scoring tech & entry-level openings across 16+ job boards and ATS APIs (Greenhouse, Lever, Ashby, SmartRecruiters), with SQLite detail caching and Excel reporting.
+* **Core Stack:** 
+  ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) 
+  ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) 
+  ![BeautifulSoup](https://img.shields.io/badge/Scraping-BeautifulSoup-green?style=flat-square) 
+  ![OpenPyXL](https://img.shields.io/badge/Reports-OpenPyXL-217346?style=flat-square)
+* **Key Focus:** Concurrent HTTP enrichment (`ThreadPoolExecutor`), regex experience verification, and persistent SQLite deduplication.
+
 ### 🌐 [order-event-driven](https://github.com/nrivera-dev/order-event-driven)
 Enterprise-grade order processing system utilizing Spring Boot WebFlux, AWS SQS event-driven messaging, PostgreSQL, and Redis.
 * **Core Stack:** 
